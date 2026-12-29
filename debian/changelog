@@ -1,6 +1,19 @@
+nebula (1.12.0-1) noble; urgency=medium
+
+  * Update to 1.12.0
+
+ -- Gabe Van Engel <gabe@schizoid.net>  Tue, 29 Dec 2026 08:28:01 +0000
+
+nebula (1.9.7-2) noble; urgency=medium
+
+  * Fix service config validation.
+  * Correct the copyright license identifier.
+
+ -- Gabe Van Engel <gabe@schizoid.net>  Mon, 28 Dec 2026 21:58:00 +0000
+
 nebula (1.9.7-1) noble; urgency=medium
 
-  * Update to 1.9.6
+  * Update to 1.9.7
 
  -- Gabe Van Engel <gabe@schizoid.net>  Fri, 31 Oct 2025 06:56:29 +0000
 
